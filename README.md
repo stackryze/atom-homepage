@@ -32,6 +32,8 @@
 
 **And many more..**
 
+For the **SiteWatcher (Public Status)** preset, replace the example URL with your public status-page URL followed by `/data?days=1`. The widget shows availability and the number of checks in that period.
+
 ## Quick Start
 
 ### Docker (Recommended)

@@ -12,6 +12,20 @@ export interface WidgetPreset {
 
 export const WIDGET_PRESETS: WidgetPreset[] = [
     {
+        id: 'sitewatcher-status',
+        name: 'SiteWatcher (Public Status)',
+        type: 'generic',
+        description: 'Displays website availability and check count from a public SiteWatcher status page',
+        icon: 'Activity',
+        defaultOptions: {
+            endpoint: 'https://sitewatcher.example.com/status-page/data?days=1',
+            fields: [
+                { label: 'Availability', path: 'totals.success_percent', format: 'percent' },
+                { label: 'Checks', path: 'totals.sample_count', format: 'number' }
+            ]
+        }
+    },
+    {
         id: 'sonarr-queue',
         name: 'Sonarr (Queue)',
         type: 'generic',
